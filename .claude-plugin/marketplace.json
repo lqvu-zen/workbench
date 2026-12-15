@@ -1,0 +1,39 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lqvu-zen",
+  "description": "Claude Code plugins by Vu Le-Quang: the devflow working method and its UI-review and release plugins.",
+  "owner": {
+    "name": "Vu Le-Quang"
+  },
+  "plugins": [
+    {
+      "name": "devflow",
+      "source": {
+        "source": "github",
+        "repo": "lqvu-zen/devflow"
+      },
+      "description": "Locate, design, implement, review and commit through fresh agents; a behaviour map; claimable plan steps; a project manager; releases through a tested candidate; guard hooks.",
+      "license": "MIT"
+    },
+    {
+      "name": "devflow-ui",
+      "source": {
+        "source": "git-subdir",
+        "url": "lqvu-zen/devflow",
+        "path": "plugins/devflow-ui"
+      },
+      "description": "One evidence-based UI/UX review of a web page, a desktop or mobile app screen, or a game UI: a prioritized report with file:line fixes. The web path needs Node 22+ and a Chrome-family browser.",
+      "license": "MIT"
+    },
+    {
+      "name": "devflow-release",
+      "source": {
+        "source": "git-subdir",
+        "url": "lqvu-zen/devflow",
+        "path": "plugins/devflow-release"
+      },
+      "description": "Releases through a tested candidate: build, release gate, a pre-release vX.Y.Z-rcN tested by the tester agent and the maintainer, then promotion of the same commit after a release review. Needs the devflow plugin.",
+      "license": "MIT"
+    }
+  ]
+}
