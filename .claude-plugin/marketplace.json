@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "lqvu-zen",
-  "description": "Claude Code plugins by Vu Le-Quang: the devflow working method and its UI-review and release plugins.",
+  "description": "Claude Code plugins by Vu Le-Quang: the devflow working method and its UI-review and release plugins, and prune.",
   "owner": {
     "name": "Vu Le-Quang"
   },
@@ -33,6 +33,15 @@
         "path": "plugins/devflow-release"
       },
       "description": "Releases through a tested candidate: build, release gate, a pre-release vX.Y.Z-rcN tested by the tester agent and the maintainer, then promotion of the same commit after a release review. Needs the devflow plugin.",
+      "license": "MIT"
+    },
+    {
+      "name": "prune",
+      "source": {
+        "source": "github",
+        "repo": "lqvu-zen/prune"
+      },
+      "description": "Find the skills, agents, MCP servers and plugins your sessions load but never use, with each one's context cost per session and how to switch it off. Read-only.",
       "license": "MIT"
     }
   ]
