@@ -10,7 +10,8 @@
       "name": "devflow",
       "source": {
         "source": "github",
-        "repo": "lqvu-zen/devflow"
+        "repo": "lqvu-zen/devflow",
+        "ref": "v0.4.0"
       },
       "description": "Locate, design, implement, review and commit through fresh agents; a behaviour map; claimable plan steps; a project manager; releases through a tested candidate; guard hooks.",
       "license": "MIT"
@@ -20,7 +21,8 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/lqvu-zen/devflow.git",
-        "path": "plugins/devflow-ui"
+        "path": "plugins/devflow-ui",
+        "ref": "v0.4.0"
       },
       "description": "One evidence-based UI/UX review of a web page, a desktop or mobile app screen, or a game UI: a prioritized report with file:line fixes. The web path needs Node 22+ and a Chrome-family browser.",
       "license": "MIT"
@@ -30,7 +32,8 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/lqvu-zen/devflow.git",
-        "path": "plugins/devflow-release"
+        "path": "plugins/devflow-release",
+        "ref": "v0.4.0"
       },
       "description": "Releases through a tested candidate: build, release gate, a pre-release vX.Y.Z-rcN tested by the tester agent and the maintainer, then promotion of the same commit after a release review. Needs the devflow plugin.",
       "license": "MIT"
